@@ -1,0 +1,11 @@
+long long sum_div(long long n){
+    int S=0;
+    for(int i=1;i*i<=n;i++){
+        if(n%i==0) {S=S+i;
+        int x=n/i;
+        if(x!=i) {S=S+x;}}
+    }
+    return S;
+
+}
+// aceasta este o functie basic ce calculeaza suma divizorilor unui numar
